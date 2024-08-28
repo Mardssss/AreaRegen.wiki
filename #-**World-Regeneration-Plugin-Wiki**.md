@@ -1,6 +1,3 @@
-
-# **World Regeneration Plugin Wiki**
-
 ## **Overview**
 
 The World Regeneration Plugin is a Minecraft plugin that allows for customizable regeneration of entire worlds or specific regions within a world. This plugin provides fine-grained control over regeneration settings, including regeneration time and delay, and supports multiple worlds and regions.
