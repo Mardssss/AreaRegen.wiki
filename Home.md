@@ -73,11 +73,11 @@ If `enabled` set to false the region will not regenerate.
 my_world:
   regions:
     region1:
-	  enabled: true
+      enabled: true
       regen-time: 5
       delay: 1
     region2:
-	  enabled: true
+      enabled: true
       regen-time: 5
       delay: 1
 ```
