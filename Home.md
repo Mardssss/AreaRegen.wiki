@@ -1,3 +1,4 @@
+
 ## **Overview**
 
 The World Regeneration Plugin is a Minecraft plugin that allows for customizable regeneration of entire worlds or specific regions within a world. This plugin provides fine-grained control over regeneration settings, including regeneration time and delay, and supports multiple worlds and regions.
@@ -40,11 +41,13 @@ The plugin uses a YAML configuration file to define regeneration settings for mu
 
 ### worlds
 
--   `world`: The World name with its own regeneration settings.
+-   `world`: The world name with its own regeneration settings.
+	 - `enabled`: Set to true/false to enable disable this world from regeneration
     -   `regen-time`: Sets the regeneration time (in ticks) for the entire world.
     -   `delay`: Sets the delay (in ticks) before starting the regeneration task for the entire world.
     -   `regions`: Defines regions within the world with their own regeneration settings.
         -   `region`: The region name with its own regeneration settings.
+            - `enabled`: Set to true/false to enable disable this world from regeneration 
             -   `regen-time`: Sets the regeneration time (in ticks) for the region.
             -   `delay`: Sets the delay (in ticks) before starting the regeneration task for the region.
 
@@ -52,9 +55,11 @@ The plugin uses a YAML configuration file to define regeneration settings for mu
 
 ### Regenerating an Entire World
 Replace  `my_world`  with your world name.
+If `enabled` set to false the world will not regenerate.
 
 ```yaml
 my_world:
+  enabled: true
   regen-time: 10
   delay: 2
 ```
@@ -63,13 +68,16 @@ my_world:
 Replace  `my_world`  with your world name.
 Replace  `region1`  with your worldguard region name.
 Replace  `region2`  with your worldguard region name.
+If `enabled` set to false the region will not regenerate.
 ```yaml
 my_world:
   regions:
     region1:
+	  enabled: true
       regen-time: 5
       delay: 1
     region2:
+	  enabled: true
       regen-time: 5
       delay: 1
 ```
