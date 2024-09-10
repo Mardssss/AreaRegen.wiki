@@ -1,7 +1,8 @@
 
+
 ## **Overview**
 
-The World Regeneration Plugin is a Minecraft plugin that allows for customizable regeneration of entire worlds or specific regions within a world. This plugin provides fine-grained control over regeneration settings, including regeneration time and delay, and supports multiple worlds and regions.
+The AreaRegen Plugin is a Minecraft plugin that allows for customizable regeneration of entire worlds or specific regions within a world. This plugin provides fine-grained control over regeneration settings, including regeneration time and delay, and supports multiple worlds and regions.
 
 
 ## **Requirements**
@@ -66,11 +67,13 @@ my_world:
 
 ### Regenerating Specific Regions within a World
 Replace  `my_world`  with your world name.
+If `my_world` `enabled` set to false both regions and the world will not regenerate
 Replace  `region1`  with your worldguard region name.
 Replace  `region2`  with your worldguard region name.
 If `enabled` set to false the region will not regenerate.
 ```yaml
 my_world:
+  enabled: true
   regions:
     region1:
       enabled: true
