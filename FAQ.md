@@ -1,3 +1,5 @@
+## **Frequently Asked Questions (FAQ)**
+=====================================
 
 ### Q: What is the purpose of the AreaRegen plugin?
 A: The AreaRegen plugin allows for customizable regeneration of entire worlds or specific regions within a world in Minecraft.
