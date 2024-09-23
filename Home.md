@@ -84,3 +84,4 @@ my_world:
       regen-time: 5
       delay: 1
 ```
+[FAQ](FAQ)
