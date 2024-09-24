@@ -1,5 +1,6 @@
 
 
+
 ## **Overview**
 
 The AreaRegen Plugin is a Minecraft plugin that allows for customizable regeneration of entire worlds or specific regions within a world. This plugin provides fine-grained control over regeneration settings, including regeneration time and delay, and supports multiple worlds and regions.
@@ -12,25 +13,17 @@ You can download WorldGuard [Here](https://dev.bukkit.org/projects/worldguard).
 
 ## **Features**
 
-### 1. World Regeneration
+|             Feature            |                                                                         Description                                                                         |
+|:------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| World Regeneration             | The plugin can regenerate entire worlds or specific regions within a world.                                                                                 |
+| Customizable Regeneration Time | The regeneration time (in ticks) can be set for each world and region, allowing for fine-grained control over the regeneration process.                     |
+| Customizable Delay             | The delay (in ticks) before starting the regeneration task can be set for each world and region, allowing for flexibility in scheduling regeneration tasks. |
+| Region-Based Regeneration      | The plugin supports regenerating specific regions within a world, which requires World Guard to be installed.                                               |
+| Multiple World Support         | The plugin can handle multiple worlds, each with its own regeneration settings.                                                                             |
+| Blacklist and Whitelist        | The plugin allows for blacklisting and whitelisting specific blocks to include or exclude from the regeneration process.                                    |
 
-The plugin can regenerate entire worlds or specific regions within a world.
-
-### 2. Customizable Regeneration Time
-
-The regeneration time (in ticks) can be set for each world and region, allowing for fine-grained control over the regeneration process.
-
-### 3. Customizable Delay
-
-The delay (in ticks) before starting the regeneration task can be set for each world and region, allowing for flexibility in scheduling regeneration tasks.
-
-### 4. Region-Based Regeneration
-
-The plugin supports regenerating specific regions within a world, which requires World Guard to be installed.
-
-### 5. Multiple World Support
-
-The plugin can handle multiple worlds, each with its own regeneration settings.
+## **Free Version Limitations**
+This section is still being developed. We will add more information soon.
 
 [Configuration](configuration)
 [FAQ](FAQ)
