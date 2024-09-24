@@ -23,8 +23,8 @@ The configuration file consists of the following sections:
 
 ### Blacklist and Whitelist
 
--   `blacklist`: A list of blocks to exclude from the regeneration process.
--   `whitelist`: A list of blocks to include in the regeneration process.
+-   `blacklisted-blocks:`: A list of blocks to exclude from the regeneration process.
+-   `whitelisted-blocks:`: A list of blocks to include in the regeneration process.
 
 ## **Examples**
 
