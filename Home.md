@@ -30,4 +30,5 @@ If you're using the free version, please note the following limitations:
 -   **Block Lists:**  You can add a maximum of 5 blocks to each blacklist and whitelist in each world and region.
 
 [Configuration](configuration)
+
 [FAQ](FAQ)
