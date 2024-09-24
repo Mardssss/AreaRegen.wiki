@@ -1,22 +1,30 @@
-## **Configuration**
+## Configuration
 
-The plugin uses a YAML configuration file to define regeneration settings for multiple worlds and regions. The configuration file consists of the following sections:
+The plugin uses a YAML configuration file to define regeneration settings for multiple worlds and regions. 
+The configuration file consists of the following sections:
 
-### debug
+### Debug
 
 -   `enabled`: Enables or disables debug mode.
 
-### worlds
+### Worlds
 
 -   `world`: The world name with its own regeneration settings.
-	 - `enabled`: Set to true/false to enable disable this world from regeneration
+    -   `enabled`: Set to  `true`/`false`  to enable/disable this world from regeneration
     -   `regen-time`: Sets the regeneration time (in ticks) for the entire world.
     -   `delay`: Sets the delay (in ticks) before starting the regeneration task for the entire world.
     -   `regions`: Defines regions within the world with their own regeneration settings.
-        -   `region`: The region name with its own regeneration settings.
-            - `enabled`: Set to true/false to enable disable this world from regeneration 
-            -   `regen-time`: Sets the regeneration time (in ticks) for the region.
-            -   `delay`: Sets the delay (in ticks) before starting the regeneration task for the region.
+
+### Regions
+ - `region`: The region name with its own regeneration settings.
+	 - `enabled`: Set to  `true`/`false`  to enable/disable this region from regeneration
+	 - `regen-time`: Sets the regeneration time (in ticks) for the region.
+	 - `delay`: Sets the delay (in ticks) before starting the regeneration task for the region.
+
+### Blacklist and Whitelist
+
+-   `blacklist`: A list of blocks to exclude from the regeneration process.
+-   `whitelist`: A list of blocks to include in the regeneration process.
 
 ## **Examples**
 
