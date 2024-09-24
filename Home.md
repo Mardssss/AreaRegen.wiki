@@ -26,7 +26,7 @@ You can download WorldGuard [Here](https://dev.bukkit.org/projects/worldguard).
 If you're using the free version, please note the following limitations:
 
 -   **Worlds:**  You can only regenerate up to 2 worlds.
--   **Areas per World:**  Each world is limited to 2 areas for regeneration.
+-   **Regions:**  Each world is limited to 2 regions for regeneration.
 -   **Block Lists:**  You can add a maximum of 5 blocks to each blacklist and whitelist in each world and region.
 
 [Configuration](configuration)
