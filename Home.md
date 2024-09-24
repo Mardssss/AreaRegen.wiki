@@ -1,5 +1,5 @@
 
-
+This section is still being developed. We will add more information soon.
 
 ## **Overview**
 
@@ -23,7 +23,11 @@ You can download WorldGuard [Here](https://dev.bukkit.org/projects/worldguard).
 | Blacklist and Whitelist        | The plugin allows for blacklisting and whitelisting specific blocks to include or exclude from the regeneration process.                                    |
 
 ## **Free Version Limitations**
-This section is still being developed. We will add more information soon.
+If you're using the free version, please note the following limitations:
+
+-   **Worlds:**  You can only regenerate up to 2 worlds.
+-   **Areas per World:**  Each world is limited to 2 areas for regeneration.
+-   **Block Lists:**  You can add a maximum of 5 blocks to each blacklist and whitelist in each world and region.
 
 [Configuration](configuration)
 [FAQ](FAQ)
