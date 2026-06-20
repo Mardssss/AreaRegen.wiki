@@ -1,34 +1,38 @@
+# AreaRegen
 
-This section is still being developed. We will add more information soon.
+AreaRegen is a Minecraft server plugin that automatically restores selected areas after they are damaged or changed. It is useful for TNT arenas, mines, event zones, PvP areas, survival protection areas, and temporary build zones.
 
-## **Overview**
+The plugin started as a TNT explosion regeneration tool and now supports multiple regeneration triggers, so each area can decide what kind of changes should be restored.
 
-The AreaRegen Plugin is a Minecraft plugin that allows for customizable regeneration of entire worlds or specific regions within a world. This plugin provides fine-grained control over regeneration settings, including regeneration time and delay, and supports multiple worlds and regions.
+## Main Features
 
+- Regenerate blocks after explosions.
+- Regenerate mined blocks.
+- Restore blocks changed by fire.
+- Restore blocks placed by players.
+- Restore supported entity-caused block changes.
+- Create custom cuboid areas in-game.
+- Configure each area separately.
+- Control regeneration delay and speed.
+- Use blacklist and whitelist material filters.
+- Choose safe container behavior to prevent item duplication.
+- Optional WorldGuard support is planned for servers that prefer WorldGuard regions.
 
-## **Requirements**
-The Area Regen plugin is a standalone plugin and does not require any additional plugins to function. However, if you want to take advantage of region-based regeneration, you will need to install **WorldGuard**.
+## Common Uses
 
-You can download WorldGuard [Here](https://dev.bukkit.org/projects/worldguard).
+- Prison mines that refill after players mine blocks.
+- TNT arenas that rebuild themselves after explosions.
+- Event areas that reset after player interaction.
+- Protected zones where fire or grief damage should not stay permanent.
+- PvP maps that restore between rounds.
 
-## **Features**
+## Wiki Pages
 
-|             Feature            |                                                                         Description                                                                         |
-|:------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| World Regeneration             | The plugin can regenerate entire worlds or specific regions within a world.                                                                                 |
-| Customizable Regeneration Time | The regeneration time (in ticks) can be set for each world and region, allowing for fine-grained control over the regeneration process.                     |
-| Customizable Delay             | The delay (in ticks) before starting the regeneration task can be set for each world and region, allowing for flexibility in scheduling regeneration tasks. |
-| Region-Based Regeneration      | The plugin supports regenerating specific regions within a world, which requires World Guard to be installed.                                               |
-| Multiple World Support         | The plugin can handle multiple worlds, each with its own regeneration settings.                                                                             |
-| Blacklist and Whitelist        | The plugin allows for blacklisting and whitelisting specific blocks to include or exclude from the regeneration process.                                    |
-
-## **Free Version Limitations**
-If you're using the free version, please note the following limitations:
-
--   **Worlds:**  You can only regenerate up to 2 worlds.
--   **Regions:**  Each world is limited to 2 regions for regeneration.
--   **Block Lists:**  You can add a maximum of 5 blocks to each blacklist and whitelist in each world and region.
-
-[Configuration](configuration)
-
-[FAQ](FAQ)
+- [Setup](Setup.md)
+- [Creating Areas](Creating-Areas.md)
+- [Commands](Commands.md)
+- [Triggers](Triggers.md)
+- [Container Handling](Container-Handling.md)
+- [Configuration](Configuration.md)
+- [Permissions](Permissions.md)
+- [FAQ](FAQ.md)
