@@ -1,90 +1,68 @@
+# Configuration
 
-## Configuration
+AreaRegen creates its files inside:
 
-The plugin uses a YAML configuration file to define regeneration settings for multiple worlds and regions. 
-The configuration file consists of the following sections:
-
-### Debug
-
--   `enabled`: Enables or disables debug mode.
-
-### Worlds
-
--   `world`: The world name with its own regeneration settings.
-    -   `enabled`: Set to  `true`/`false`  to enable/disable this world from regeneration
-    -   `regen-time`: Sets the regeneration time (in ticks) for the entire world.
-    -   `delay`: Sets the delay (in ticks) before starting the regeneration task for the entire world.
-    -   `regions`: Defines regions within the world with their own regeneration settings.
-
-### Regions
- - `region`: The region name with its own regeneration settings.
-	 - `enabled`: Set to  `true`/`false`  to enable/disable this region from regeneration
-	 - `regen-time`: Sets the regeneration time (in ticks) for the region.
-	 - `delay`: Sets the delay (in ticks) before starting the regeneration task for the region.
-
-### Blacklist and Whitelist
-
--   `blacklisted-blocks:`: A list of blocks to exclude from the regeneration process.
--   `whitelisted-blocks:`: A list of blocks to include in the regeneration process.
-
-## **Examples**
-
-
-### Regenerating an Entire World
-Replace  `my_world`  with your world name.
-
-`enabled`: Set to  `true`  to enable regeneration for this world, or  `false`  to disable it.
-
-`regen-time`: Sets the regeneration time (in ticks) for the entire world.
-
-`delay`: Sets the delay (in ticks) before starting the regeneration task for the entire world.
-
-`blacklisted-blocks`: A list of blocks to exclude from the regeneration process. In this example,  `STONE`  blocks will not be regenerated.
-
-`whitelisted-blocks`: A list of blocks to include in the regeneration process. In this example, no blocks are whitelisted, so all blocks except  `STONE`  will be regenerated.
-
-```yaml
-my_world:
-  enabled: true
-  regen-time: 10
-  delay: 2
-  blacklisted-blocks: 
-    - STONE
-  whitelisted-blocks: {} # Use `{}` if you dont want to include blocks
+```text
+plugins/AreaRegen/
 ```
 
-### Regenerating Specific Regions within a World
-Replace  `my_world`  with your world name.
+Most area settings are stored in:
 
-Replace  `region1`  with your worldguard region name.
-
-Replace  `region2`  with your worldguard region name.
-
-If `my_world` `enabled` set to false both regions and the world will not regenerate.
-
-If `enabled` set to false the region will not regenerate.
-
-`regen-time`: Sets the regeneration time (in ticks) for the region.
-
-`delay`: Sets the delay (in ticks) before starting the regeneration task for the region.
-
-`blacklisted-blocks`: A list of blocks to exclude from the regeneration process. 
-
-`whitelisted-blocks`: A list of blocks to include in the regeneration process. In this example,  only `STONE`  blocks will be regenerated.
-
-```yaml
-my_world:
-  enabled: true
-  regions:
-    region1:
-      enabled: true
-      regen-time: 10
-      delay: 2
-      blacklisted-blocks: {} # Use `{}` if you dont want to include blocks
-      whitelisted-blocks: 
-        - STONE
-    region2:
-      enabled: true
-      regen-time: 5
-      delay: 1
+```text
+areas.yml
 ```
+
+## Common Area Settings
+
+An area can define:
+
+- the world it belongs to
+- two selected corner points
+- whether the area is enabled
+- regeneration delay
+- regeneration speed
+- active triggers
+- material blacklist
+- material whitelist
+- container behavior
+
+## Delay And Speed
+
+`delay` controls how long the plugin waits before regeneration starts.
+
+`regen-time` controls how quickly blocks regenerate after the task starts.
+
+Minecraft uses ticks. 20 ticks is about 1 second.
+
+## Material Filters
+
+Use a blacklist when most blocks should regenerate but a few should not.
+
+Use a whitelist when only specific blocks should regenerate.
+
+Examples:
+
+- blacklist TNT so TNT itself does not come back
+- whitelist stone and ores for a mine
+- blacklist containers if you want to handle them manually
+
+## Container Mode
+
+Use container mode to control item safety.
+
+Recommended public survival setting:
+
+```text
+EMPTY
+```
+
+See [Container Handling](Container-Handling.md) for details.
+
+## Editing Files
+
+If you edit files manually:
+
+1. Stop the server or make a backup first.
+2. Edit the file.
+3. Start the server or run `/arearegen reload`.
+4. Test the area.
